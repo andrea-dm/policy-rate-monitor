@@ -16,7 +16,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: astral-sh/setup-uv@v10.3.3
+    - uses: astral-sh/setup-uv@v10.4.0
       with:
         # uv 0.13.4 dropped the compromised emSign root from its bundle; 0.13.5 also rejects
         # chains that hold the compromised intermediate keys.
